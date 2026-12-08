@@ -12,6 +12,6 @@ CREATE TABLE raw.day3 AS (
 SELECT * FROM "/Users/iamsam/WorkingFiles/aoc-2026/data/day3.csv"
 );
 
-SELECT * FROM raw.day3;
-
-CREATE SCHEMA IF NOT EXISTS clean;
+CREATE TABLE raw.day4 AS (
+SELECT * FROM "/Users/iamsam/WorkingFiles/aoc-2026/data/day4.csv"
+);
