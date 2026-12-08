@@ -1,30 +1,22 @@
-import duckdb
-con = duckdb.connect() 
-
-#Most Often
-con.sql(
-"""
+-- Most Often
 WITH TOP_THREE AS (
 SELECT raw
      , count(1) CNT 
-FROM 'data/day1.csv' 
+FROM raw.day1
 GROUP BY 1
 ORDER BY CNT DESC
 LIMIT 3
 )
 
-SELECT PRODUCT(RAW) AS MOST_OFTEN FROM TOP_THREE
-"""
-).show()
+SELECT PRODUCT(RAW) AS MOST_OFTEN
+FROM TOP_THREE;
 
-#Least Often
 
-con.sql(
-"""
+-- Least Often
 WITH TOP_THREE AS (
 SELECT raw
      , count(1) CNT 
-FROM 'data/day1.csv' 
+FROM raw.day1
 GROUP BY 1
 ORDER BY CNT ASC
 LIMIT 3

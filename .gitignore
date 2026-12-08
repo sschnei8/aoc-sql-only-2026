@@ -7,6 +7,9 @@ wheels/
 *.egg-info
 .env
 data/*
+.idea/
+*.duckdb
+*.duckdb.*
 
 # Virtual environments
 .venv

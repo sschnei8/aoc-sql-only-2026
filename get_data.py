@@ -1,4 +1,7 @@
 import csv, os, pathlib, requests
+from dotenv import load_dotenv
+
+load_dotenv()
 
 aoc_day = int(input('day: '))
 
