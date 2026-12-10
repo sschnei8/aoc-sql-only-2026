@@ -15,3 +15,12 @@ SELECT * FROM "/Users/iamsam/WorkingFiles/aoc-2026/data/day3.csv"
 CREATE TABLE raw.day4 AS (
 SELECT * FROM "/Users/iamsam/WorkingFiles/aoc-2026/data/day4.csv"
 );
+
+CREATE TABLE raw.day5 AS (
+SELECT * FROM "/Users/iamsam/WorkingFiles/aoc-2026/data/day5.csv"
+);
+
+CREATE TABLE raw.day6 AS (
+SELECT * FROM "/Users/iamsam/WorkingFiles/aoc-2026/data/day6.csv"
+);
+
